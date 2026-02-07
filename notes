@@ -1,0 +1,12 @@
+The npm init command is used to initialize a new Node.js project in the current directory. It is an interactive command-line utility that creates a package.json file, which is essential for managing project metadata, scripts, and dependencies. 
+
+npm init --yes (or npm init -y): This command instantly generates a package.json file with all default values, skipping the interactive prompts. This is a time-saver for simple projects or experiments.
+
+In node you run a file with node file-name(ex.  node index.js).
+
+In scripts inside package .json , you can create your own script as start(any name you want) and write node index.js(main file name) inside it and now you can run "npm run start" at the terminal.
+"scripts": {
+    "start": "node index.js"
+  },
+
+process.env: In Node.js, all environment variables are accessible through the global process.env object.
